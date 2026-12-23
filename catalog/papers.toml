@@ -76,9 +76,21 @@ starred = true
 note = "In Approximation Algorithms for Combinatorial Optimization (APPROX 2000), Lecture Notes in Computer Science (2000), pp. 84-95."
 
 [[paper]]
-id = "feige2001-dense"
+id = "asahiro2000"
 family = 1
 order = 3
+authors = "Asahiro, Iwama, Tamaki, Tokuyama"
+year = "2000"
+title = "Greedily Finding a Dense Subgraph"
+url = "https://doi.org/10.1006/jagm.1999.1062"
+kind = "theory+algorithm"
+root = "Asahiro2000"
+status = "todo"
+
+[[paper]]
+id = "feige2001-dense"
+family = 1
+order = 4
 authors = "Feige, Peleg, Kortsarz"
 year = "2001"
 title = "The Dense k-Subgraph Problem"
@@ -90,7 +102,7 @@ status = "todo"
 [[paper]]
 id = "asahiro2002"
 family = 1
-order = 4
+order = 5
 authors = "Asahiro, Hassin, Iwama"
 year = "2002"
 title = "Complexity of finding dense subgraphs"
@@ -102,7 +114,7 @@ status = "todo"
 [[paper]]
 id = "khuller2009"
 family = 1
-order = 5
+order = 6
 authors = "Khuller, Saha"
 year = "2009"
 title = "On Finding Dense Subgraphs"
@@ -114,7 +126,7 @@ status = "todo"
 [[paper]]
 id = "andersen2009-dense"
 family = 1
-order = 6
+order = 7
 authors = "Andersen, Chellapilla"
 year = "2009"
 title = "Finding Dense Subgraphs with Size Bounds"
@@ -126,7 +138,7 @@ status = "todo"
 [[paper]]
 id = "bhaskara2010"
 family = 1
-order = 7
+order = 8
 authors = "Bhaskara, Charikar, Chlamtac, Feige, Vijayaraghavan"
 year = "2010"
 title = "Detecting high log-densities: an O(n^(1/4)) approximation for densest k-subgraph"
@@ -140,7 +152,7 @@ note = "In the 42nd ACM Symposium on Theory of Computing (STOC 2010), pp. 201-21
 [[paper]]
 id = "bahmani2012"
 family = 1
-order = 8
+order = 9
 authors = "Bahmani, Kumar, Vassilvitskii"
 year = "2012"
 title = "Densest subgraph in streaming and MapReduce"
@@ -152,7 +164,7 @@ status = "todo"
 [[paper]]
 id = "bhattacharya2015"
 family = 1
-order = 9
+order = 10
 authors = "Bhattacharya, Henzinger, Nanongkai, Tsourakakis"
 year = "2015"
 title = "Space- and Time-Efficient Algorithm for Maintaining Dense Subgraphs on One-Pass Dynamic Streams"
@@ -165,7 +177,7 @@ note = "In the 47th Annual ACM Symposium on Theory of Computing (STOC 2015), pp.
 [[paper]]
 id = "mcgregor2015"
 family = 1
-order = 10
+order = 11
 authors = "McGregor, Tench, Vorotnikova, Vu"
 year = "2015"
 title = "Densest Subgraph in Dynamic Graph Streams"
@@ -178,7 +190,7 @@ note = "In Mathematical Foundations of Computer Science (MFCS 2015), Lecture Not
 [[paper]]
 id = "qin2015"
 family = 1
-order = 11
+order = 12
 authors = "Qin, Li, Chang, Zhang"
 year = "2015"
 title = "Locally Densest Subgraph Discovery"
@@ -191,7 +203,7 @@ note = "In the 21st ACM SIGKDD International Conference on Knowledge Discovery a
 [[paper]]
 id = "tsourakakis2015"
 family = 1
-order = 12
+order = 13
 authors = "Tsourakakis"
 year = "2015"
 title = "The K-clique Densest Subgraph Problem"
@@ -202,9 +214,22 @@ status = "todo"
 note = "In the 24th International Conference on World Wide Web (WWW 2015), pp. 1122-1132."
 
 [[paper]]
+id = "epasto2015"
+family = 1
+order = 14
+authors = "Epasto, Lattanzi, Sozio"
+year = "2015"
+title = "Efficient Densest Subgraph Computation in Evolving Graphs"
+url = "https://doi.org/10.1145/2736277.2741638"
+kind = "theory"
+root = "Epasto2015"
+status = "todo"
+note = "In the 24th International Conference on World Wide Web (WWW 2015), pp. 300-310."
+
+[[paper]]
 id = "manurangsi2017"
 family = 1
-order = 13
+order = 15
 authors = "Manurangsi"
 year = "2017"
 title = "Almost-polynomial ratio ETH-hardness of approximating densest k-subgraph"
@@ -217,7 +242,7 @@ note = "In the 49th Annual ACM SIGACT Symposium on Theory of Computing (STOC 201
 [[paper]]
 id = "danisch2017"
 family = 1
-order = 14
+order = 16
 authors = "Danisch, Chan, Sozio"
 year = "2017"
 title = "Large Scale Density-friendly Graph Decomposition via Convex Programming"
@@ -229,7 +254,7 @@ status = "todo"
 [[paper]]
 id = "kawase2018"
 family = 1
-order = 15
+order = 17
 authors = "Kawase, Miyauchi"
 year = "2018"
 title = "The Densest Subgraph Problem with a Convex/Concave Size Function"
@@ -241,7 +266,7 @@ status = "todo"
 [[paper]]
 id = "miyauchi2018"
 family = 1
-order = 16
+order = 18
 authors = "Miyauchi, Takeda"
 year = "2018"
 title = "Robust Densest Subgraph Discovery"
@@ -254,7 +279,7 @@ note = "In the 2018 IEEE International Conference on Data Mining (ICDM 2018), pp
 [[paper]]
 id = "fang2019"
 family = 1
-order = 17
+order = 19
 authors = "Fang, Yu, Cheng, Lakshmanan, Lin"
 year = "2019"
 title = "Efficient algorithms for densest subgraph discovery"
@@ -266,7 +291,7 @@ status = "todo"
 [[paper]]
 id = "tatti2019"
 family = 1
-order = 18
+order = 20
 authors = "Tatti"
 year = "2019"
 title = "Density-Friendly Graph Decomposition"
@@ -278,7 +303,7 @@ status = "todo"
 [[paper]]
 id = "sawlani2020"
 family = 1
-order = 19
+order = 21
 authors = "Sawlani, Wang"
 year = "2020"
 title = "Near-optimal fully dynamic densest subgraph"
@@ -291,7 +316,7 @@ note = "In the 52nd Annual ACM SIGACT Symposium on Theory of Computing (STOC 202
 [[paper]]
 id = "boob2020"
 family = 1
-order = 20
+order = 22
 authors = "Boob et al."
 year = "2020"
 title = "Flowless: Extracting Densest Subgraphs Without Flow Computations"
@@ -303,7 +328,7 @@ status = "todo"
 [[paper]]
 id = "bonchi2021"
 family = 1
-order = 21
+order = 23
 authors = "Bonchi, García-Soriano, Miyauchi, Tsourakakis"
 year = "2021"
 title = "Finding densest k-connected subgraphs"
@@ -315,7 +340,7 @@ status = "todo"
 [[paper]]
 id = "veldt2021"
 family = 1
-order = 22
+order = 24
 authors = "Veldt, Benson, Kleinberg"
 year = "2021"
 title = "The Generalized Mean Densest Subgraph Problem"
@@ -328,7 +353,7 @@ note = "In the 27th ACM SIGKDD Conference on Knowledge Discovery & Data Mining (
 [[paper]]
 id = "harb2022"
 family = 1
-order = 23
+order = 25
 authors = "Harb, Quanrud, Chekuri"
 year = "2022"
 title = "Faster and Scalable Algorithms for Densest Subgraph and Decomposition"
@@ -341,7 +366,7 @@ note = "In Advances in Neural Information Processing Systems 35 (NeurIPS 2022), 
 [[paper]]
 id = "chekuri2022"
 family = 1
-order = 24
+order = 26
 authors = "Chekuri, Quanrud, Torres"
 year = "2022"
 title = "Densest Subgraph: Supermodularity, Iterative Peeling, and Flow"
@@ -353,7 +378,7 @@ status = "todo"
 [[paper]]
 id = "chandrasekaran2024"
 family = 1
-order = 25
+order = 27
 authors = "Chandrasekaran, Chekuri, Torres, Zhu"
 year = "2024"
 title = "On the Generalized Mean Densest Subgraph Problem: Complexity and Algorithms"
@@ -363,14 +388,10 @@ root = "Chandrasekaran2024"
 status = "todo"
 note = "In Approximation, Randomization, and Combinatorial Optimization. Algorithms and Techniques (APPROX/RANDOM 2024), LIPIcs 317, 9."
 
-# ---------------------------------------------------------------------------------------------
-# 2. Cores and trusses
-# ---------------------------------------------------------------------------------------------
-
 [[paper]]
 id = "lanciano2024"
 family = 1
-order = 26
+order = 28
 authors = "Lanciano, Miyauchi, Fazzone, Bonchi"
 year = "2024"
 title = "A Survey on the Densest Subgraph Problem and its Variants"
@@ -380,7 +401,7 @@ root = "Lanciano2024"
 status = "todo"
 
 # ---------------------------------------------------------------------------------------------
-# 5. Graph isomorphism
+# 2. Cores and trusses
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
@@ -422,9 +443,21 @@ status = "todo"
 note = "A preprint, arXiv cs/0310049 (2003). Its journal version is Batagelj, Zaveršnik, Fast algorithms for determining (generalized) core groups in social networks, Advances in Data Analysis and Classification 5(2) (2011), 129-145, doi 10.1007/s11634-010-0079-y."
 
 [[paper]]
-id = "wang2012"
+id = "moody2003"
 family = 2
 order = 4
+authors = "Moody, White"
+year = "2003"
+title = "Structural Cohesion and Embeddedness: A Hierarchical Concept of Social Groups"
+url = "https://doi.org/10.2307/3088904"
+kind = "theory+method"
+root = "Moody2003"
+status = "todo"
+
+[[paper]]
+id = "wang2012"
+family = 2
+order = 5
 authors = "Wang, Cheng"
 year = "2012"
 title = "Truss decomposition in massive networks"
@@ -436,7 +469,7 @@ status = "todo"
 [[paper]]
 id = "sariyuce2015"
 family = 2
-order = 5
+order = 6
 authors = "Sarıyüce, Seshadhri, Pinar, Çatalyürek"
 year = "2015"
 title = "Finding the Hierarchy of Dense Subgraphs using Nucleus Decompositions"
@@ -511,9 +544,33 @@ root = "Mokken1979"
 status = "todo"
 
 [[paper]]
-id = "eppstein2010"
+id = "peeters2003"
 family = 3
 order = 6
+authors = "Peeters"
+year = "2003"
+title = "The maximum edge biclique problem is NP-complete"
+url = "https://doi.org/10.1016/s0166-218x(03)00333-0"
+kind = "theory"
+root = "Peeters2003"
+status = "todo"
+
+[[paper]]
+id = "tomita2006"
+family = 3
+order = 7
+authors = "Tomita, Tanaka, Takahashi"
+year = "2006"
+title = "The worst-case time complexity for generating all maximal cliques and computational experiments"
+url = "https://doi.org/10.1016/j.tcs.2006.06.015"
+kind = "theory"
+root = "Tomita2006"
+status = "todo"
+
+[[paper]]
+id = "eppstein2010"
+family = 3
+order = 8
 authors = "Eppstein, Löffler, Strash"
 year = "2010"
 title = "Listing All Maximal Cliques in Sparse Graphs in Near-Optimal Time"
@@ -526,7 +583,7 @@ note = "In Algorithms and Computation (ISAAC 2010), Lecture Notes in Computer Sc
 [[paper]]
 id = "tsourakakis2013"
 family = 3
-order = 7
+order = 9
 authors = "Tsourakakis, Bonchi, Gionis, Gullo, Tsiarli"
 year = "2013"
 title = "Denser than the densest subgraph: extracting optimal quasi-cliques with quality guarantees"
@@ -535,3 +592,15 @@ kind = "theory+algorithm"
 root = "Tsourakakis2013"
 status = "todo"
 note = "In the 19th ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD 2013), pp. 104-112."
+
+[[paper]]
+id = "pattillo2013"
+family = 3
+order = 10
+authors = "Pattillo, Veremyev, Butenko, Boginski"
+year = "2013"
+title = "On the maximum quasi-clique problem"
+url = "https://doi.org/10.1016/j.dam.2012.07.019"
+kind = "theory"
+root = "Pattillo2013"
+status = "todo"

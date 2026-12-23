@@ -27,10 +27,10 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Densest subgraphs](#1-densest-subgraphs) | 26 | 0 | 0 | 0 | 26 |
-| [2. Cores and trusses](#2-cores-and-trusses) | 5 | 0 | 0 | 0 | 5 |
-| [3. Cliques and their relaxations](#3-cliques-and-their-relaxations) | 7 | 0 | 0 | 0 | 7 |
-| **All** | **38** | **0** | **0** | **0** | **38** |
+| [1. Densest subgraphs](#1-densest-subgraphs) | 28 | 0 | 0 | 0 | 28 |
+| [2. Cores and trusses](#2-cores-and-trusses) | 6 | 0 | 0 | 0 | 6 |
+| [3. Cliques and their relaxations](#3-cliques-and-their-relaxations) | 10 | 0 | 0 | 0 | 10 |
+| **All** | **44** | **0** | **0** | **0** | **44** |
 
 <!-- END catalog:summary -->
 
@@ -52,6 +52,7 @@ The starred papers (★) are a shorter route through the field.
 
 - [ ] ★ Goldberg (1984), [Finding a Maximum Density Subgraph](https://www2.eecs.berkeley.edu/Pubs/TechRpts/1984/Archive/CSD-84-171.pdf)
 - [ ] ★ Charikar (2000), [Greedy Approximation Algorithms for Finding Dense Components in a Graph](https://doi.org/10.1007/3-540-44436-X_10)
+- [ ] Asahiro, Iwama, Tamaki, Tokuyama (2000), [Greedily Finding a Dense Subgraph](https://doi.org/10.1006/jagm.1999.1062)
 - [ ] Feige, Peleg, Kortsarz (2001), [The Dense k-Subgraph Problem](https://doi.org/10.1007/s004530010050)
 - [ ] Asahiro, Hassin, Iwama (2002), [Complexity of finding dense subgraphs](https://doi.org/10.1016/s0166-218x(01)00243-8)
 - [ ] Khuller, Saha (2009), [On Finding Dense Subgraphs](https://doi.org/10.1007/978-3-642-02927-1_50)
@@ -62,6 +63,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] McGregor, Tench, Vorotnikova, Vu (2015), [Densest Subgraph in Dynamic Graph Streams](https://doi.org/10.1007/978-3-662-48054-0_39)
 - [ ] Qin, Li, Chang, Zhang (2015), [Locally Densest Subgraph Discovery](https://doi.org/10.1145/2783258.2783299)
 - [ ] Tsourakakis (2015), [The K-clique Densest Subgraph Problem](https://doi.org/10.1145/2736277.2741098)
+- [ ] Epasto, Lattanzi, Sozio (2015), [Efficient Densest Subgraph Computation in Evolving Graphs](https://doi.org/10.1145/2736277.2741638)
 - [ ] Manurangsi (2017), [Almost-polynomial ratio ETH-hardness of approximating densest k-subgraph](https://doi.org/10.1145/3055399.3055412)
 - [ ] Danisch, Chan, Sozio (2017), [Large Scale Density-friendly Graph Decomposition via Convex Programming](https://doi.org/10.1145/3038912.3052619)
 - [ ] Kawase, Miyauchi (2018), [The Densest Subgraph Problem with a Convex/Concave Size Function](https://doi.org/10.1007/s00453-017-0400-7)
@@ -82,6 +84,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] ★ Seidman (1983), [Network structure and minimum degree](https://doi.org/10.1016/0378-8733(83)90028-X)
 - [ ] Matula, Beck (1983), [Smallest-last ordering and clustering and graph coloring algorithms](https://doi.org/10.1145/2402.322385)
 - [ ] Batagelj, Zaveršnik (2003), [An O(m) Algorithm for Cores Decomposition of Networks](https://arxiv.org/abs/cs/0310049)
+- [ ] Moody, White (2003), [Structural Cohesion and Embeddedness: A Hierarchical Concept of Social Groups](https://doi.org/10.2307/3088904)
 - [ ] Wang, Cheng (2012), [Truss decomposition in massive networks](https://doi.org/10.14778/2311906.2311909)
 - [ ] Sarıyüce, Seshadhri, Pinar, Çatalyürek (2015), [Finding the Hierarchy of Dense Subgraphs using Nucleus Decompositions](https://doi.org/10.1145/2736277.2741640)
 
@@ -92,8 +95,11 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Alba (1973), [A graph-theoretic definition of a sociometric clique](https://doi.org/10.1080/0022250X.1973.9989826)
 - [ ] Seidman, Foster (1978), [A graph-theoretic generalization of the clique concept](https://doi.org/10.1080/0022250X.1978.9989883)
 - [ ] Mokken (1979), [Cliques, clubs and clans](https://doi.org/10.1007/bf00139635)
+- [ ] Peeters (2003), [The maximum edge biclique problem is NP-complete](https://doi.org/10.1016/s0166-218x(03)00333-0)
+- [ ] Tomita, Tanaka, Takahashi (2006), [The worst-case time complexity for generating all maximal cliques and computational experiments](https://doi.org/10.1016/j.tcs.2006.06.015)
 - [ ] Eppstein, Löffler, Strash (2010), [Listing All Maximal Cliques in Sparse Graphs in Near-Optimal Time](https://doi.org/10.1007/978-3-642-17517-6_36)
 - [ ] Tsourakakis, Bonchi, Gionis, Gullo, Tsiarli (2013), [Denser than the densest subgraph: extracting optimal quasi-cliques with quality guarantees](https://doi.org/10.1145/2487575.2487645)
+- [ ] Pattillo, Veremyev, Butenko, Boginski (2013), [On the maximum quasi-clique problem](https://doi.org/10.1016/j.dam.2012.07.019)
 
 <!-- END catalog:papers -->
 
