@@ -58,9 +58,9 @@ url = "https://www2.eecs.berkeley.edu/Pubs/TechRpts/1984/Archive/CSD-84-171.pdf"
 kind = "theory+algorithm"
 root = "Goldberg1984"
 status = "formalized"
-commit = "6eb691aaa6234fd0042287aaa802cf5353f37be1"
+commit = "cf05a77583de8182f2dfa22f76c86aa448a1dc86"
 starred = true
-builds_on = ["ford1956", "nagamochi1992"]
+builds_on = ["ford1956"]
 note = "Technical report UCB/CSD-84-171, Computer Science Division, University of California, Berkeley (1984)."
 
 [[paper]]
@@ -74,9 +74,8 @@ url = "https://doi.org/10.1007/3-540-44436-X_10"
 kind = "theory+algorithm"
 root = "Charikar2000"
 status = "formalized"
-commit = "84e50e718ec50f5fd1d348a031dc1b8cd6bd63ce"
+commit = "f2ff21fa5d74f6ab0d72cea94539765d4573fc6b"
 starred = true
-builds_on = ["nagamochi1992"]
 note = "In Approximation Algorithms for Combinatorial Optimization (APPROX 2000), Lecture Notes in Computer Science (2000), pp. 84-95."
 
 [[paper]]
