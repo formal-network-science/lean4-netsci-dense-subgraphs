@@ -57,8 +57,10 @@ title = "Finding a Maximum Density Subgraph"
 url = "https://www2.eecs.berkeley.edu/Pubs/TechRpts/1984/Archive/CSD-84-171.pdf"
 kind = "theory+algorithm"
 root = "Goldberg1984"
-status = "todo"
+status = "formalized"
+commit = "e9109b6bf514fa915c79a5968eafc476866ba1d0"
 starred = true
+builds_on = ["ford1956", "nagamochi1992"]
 note = "Technical report UCB/CSD-84-171, Computer Science Division, University of California, Berkeley (1984)."
 
 [[paper]]

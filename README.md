@@ -27,10 +27,10 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Densest subgraphs](#1-densest-subgraphs) | 28 | 0 | 0 | 0 | 28 |
+| [1. Densest subgraphs](#1-densest-subgraphs) | 28 | 1 | 0 | 0 | 27 |
 | [2. Cores and trusses](#2-cores-and-trusses) | 6 | 0 | 0 | 0 | 6 |
 | [3. Cliques and their relaxations](#3-cliques-and-their-relaxations) | 10 | 0 | 0 | 0 | 10 |
-| **All** | **44** | **0** | **0** | **0** | **44** |
+| **All** | **44** | **1** | **0** | **0** | **43** |
 
 <!-- END catalog:summary -->
 
@@ -50,7 +50,7 @@ The starred papers (★) are a shorter route through the field.
 
 ### 1. Densest subgraphs
 
-- [ ] ★ Goldberg (1984), [Finding a Maximum Density Subgraph](https://www2.eecs.berkeley.edu/Pubs/TechRpts/1984/Archive/CSD-84-171.pdf)
+- [x] ★ Goldberg (1984), [Finding a Maximum Density Subgraph](https://www2.eecs.berkeley.edu/Pubs/TechRpts/1984/Archive/CSD-84-171.pdf): [lean4-goldberg1984](https://github.com/formal-network-science/lean4-goldberg1984)
 - [ ] ★ Charikar (2000), [Greedy Approximation Algorithms for Finding Dense Components in a Graph](https://doi.org/10.1007/3-540-44436-X_10)
 - [ ] Asahiro, Iwama, Tamaki, Tokuyama (2000), [Greedily Finding a Dense Subgraph](https://doi.org/10.1006/jagm.1999.1062)
 - [ ] Feige, Peleg, Kortsarz (2001), [The Dense k-Subgraph Problem](https://doi.org/10.1007/s004530010050)
